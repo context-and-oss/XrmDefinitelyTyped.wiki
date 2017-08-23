@@ -1,7 +1,7 @@
 **Usage**
 
 * [[Getting Started]]
-* [Usage](Tool usage)
+* [Usage](Tool-usage)
 * [[Form scripting]]
 * [[Form intersections]]
 * [[XrmQuery (Web API)]]
