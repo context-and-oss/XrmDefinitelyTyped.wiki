@@ -31,7 +31,7 @@ as well as providing  **full intellisense** for the APIs and entities, which gre
 Get started
 -----------
 
-Check out the [Getting started](Getting started) page, and which [options are available](Tool usage) for XrmDefinitelyTyped.
+Check out the [Getting started](Getting-started) page, and which [options are available](Tool-usage) for XrmDefinitelyTyped.
 
 Then depending on what you need to do, check out how the different parts work by following the links in the side menu.
 
