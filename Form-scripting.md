@@ -56,7 +56,7 @@ namespace DG.Contact {
 In your desired IDE, you will now get intellisense for that specific 
 contact form, with all of its attributes, controls, tabs and sections:
 
-![](http://i.imgur.com/LqlTu7x.gif)
+![](https://github.com/delegateas/XrmDefinitelyTyped/blob/gh_master/docs/files/img/attribute-intellisense.gif)
 
 Each attribute and control on the form will have the correct type, which 
 gives you type safety on the following values and functions!
