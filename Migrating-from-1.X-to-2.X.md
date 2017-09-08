@@ -1,4 +1,4 @@
-Migrating from 1.X to 2.0
+Migrating from 1.X to 2.X
 ===========================
 
 Most of the renames and relocation of interfaces to different namespace can solved by using simple search and replace functionality, 
