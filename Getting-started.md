@@ -6,7 +6,7 @@ Get up and running with XrmDefinitelyTyped in a few minutes by following this gu
 Prerequisities
 --------------
 
-* [TypeScript 2.0 - 2.3.3](http://www.typescriptlang.org/index.html#download-links) installed
+* [TypeScript 2.0<](http://www.typescriptlang.org/index.html#download-links) installed
 * TypeScript is set up to compile `.ts` files in your project
 
 
