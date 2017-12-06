@@ -21,7 +21,7 @@ It generates data-specific declaration files for:
   * Global and entity-specific option sets
   * The standard [SDK.REST.js][rest] API for querying CRM via [OData][odata].
   * The standard [SDK.MetaData.js][metadata] API for querying the metadata of CRM.
-  * [XrmQuery][xrmquery] for the Web API and the old REST endpoint. XrmQuery makes it
+  * [[XrmQuery|XrmQuery-Web-API]] for the Web API and the old REST endpoint. XrmQuery makes it
     possible to perform fully type-safe queries to CRM.
 
 
@@ -35,7 +35,6 @@ Check out the [Getting started](Getting-started) page, and which [options are av
 
 Then depending on what you need to do, check out how the different parts work by following the links in the side menu.
 
-  [xrmquery]: xrmquery-web.html
   [xrm]: https://msdn.microsoft.com/en-us/library/gg328255.aspx
   [rest]: https://msdn.microsoft.com/en-us/library/gg334427.aspx#BKMK_SDKREST
   [metadata]: https://msdn.microsoft.com/en-us/library/gg594428.aspx
