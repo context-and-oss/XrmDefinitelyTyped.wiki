@@ -38,6 +38,24 @@ Step-by-step
 
 Recommended form script file-setup
 ----------------------
+With the release of Dynamics CRM v9, Xrm.Page has been deprecated and if you are developing towards v9 or a newer version you should therefore use a different template.
+
+### Using Dynamics CRM v9 and above
+
+```typescript
+namespace DG.Contact {
+    var Form: Form.contact.Main.Information;
+
+    export function onLoad(executionContext: Xrm.ExecutionContext<any>) {
+    Form = <Form.contact.Main.Information> executionContext.getFormContext();
+        // Code here..
+        Form.getAttribute("firstname");
+    }
+}
+```
+Remember to tick 'Pass execution context as first parameter' in CRM, when adding your function to the Form.
+
+### Usign Dynamics CRM v8 and below
 
 Either make a new variable (i.e. `Page`), and set it to `Xrm.Page` casted to the desired form type:
 
