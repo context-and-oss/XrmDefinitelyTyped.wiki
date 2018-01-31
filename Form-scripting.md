@@ -26,8 +26,29 @@ you get access to the specific Xrm object model API for that form!
 
 
 We just need to tell the compiler what page we are currently making logic for
-(`Form.contact.Main.Information`), which can be done in two ways:
+(`Form.contact.Main.Information`), depending on which version of Dynamics Crm you are developing for, there is the following options:
 
+#### Dynamics CRM v9 and above
+```typescript
+var Form = <Form.contact.Main.Information> executionContext.getFormContext();
+```
+> Note that executionContext is only obtainable as a parameter passed to a function called by CRM.
+
+Below is an example of an initial setup for your code file.
+
+```typescript
+namespace DG.Contact {
+    var Form: Form.contact.Main.Information;
+
+    export function onLoad(executionContext: Xrm.ExecutionContext<any>) {
+    Form = <Form.contact.Main.Information> executionContext.getFormContext();
+        // Code here..
+    }
+}
+```
+> Note that when adding the function to CRM you have to remember to tick 'Pass execution context as first parameter'
+
+#### Dynamics CRM v8 and below
 ```typescript
 // Either declare the Xrm variable to be of the wanted type
 declare var Xrm: Xrm<Form.contact.Main.Information>;
