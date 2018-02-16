@@ -23,7 +23,7 @@ Step-by-step
 
 1. [Install the package via NuGet](https://www.nuget.org/packages/Delegate.XrmDefinitelyTyped)
 2. Edit the `appSettings` in the configuration file (`XrmDefinitelyTyped.exe.config`) to fit your Dynamics CRM environment and needs
-   (see [arguments available to XDT](Tool usage)).
+   (see [arguments available to XDT](Tool-usage)).
 
 
 **Usage:**
