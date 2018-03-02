@@ -31,6 +31,7 @@ Here is the full list of arguments for configuring the tool:
 | useconfig         | uc          | Also applies the arguments found in the `.config` file.
 | useDeprecated     | ud          | Set to true if typings for deprecated functionality should be generated
 | views             | v           | Generates declaration files for views in the given solutions. If given a string, all the interfaces will be put in a namespace of that name. For example -views=View puts all interfaces in namespace "View"
+| generateMappings  | gm          | Set to true to generate attribute and control mappings
 
 You can also view this list of arguments using the "**/help**" argument.
 
