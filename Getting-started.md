@@ -6,7 +6,7 @@ Get up and running with XrmDefinitelyTyped in a few minutes by following this gu
 Prerequisities
 --------------
 
-* [TypeScript 2.0<](http://www.typescriptlang.org/index.html#download-links) installed
+* [TypeScript >2.0](http://www.typescriptlang.org/index.html#download-links) installed
 * TypeScript is set up to compile `.ts` files in your project
 
 
@@ -38,33 +38,36 @@ Step-by-step
 
 Recommended form script file-setup
 ----------------------
-With the release of Dynamics CRM v9, Xrm.Page has been deprecated and if you are developing towards v9 or a newer version you should therefore use a different template.
+With the release of Dynamics CRM v9, `Xrm.Page` has been deprecated. This means that if you are developing towards version 9 or newer, you should use a different file-setup.
 
 ### Using Dynamics CRM v9 and above
+
+You can get the form context via the execution context on CRM function handlers, and cast it to the desired form type:
 
 ```typescript
 namespace DG.Contact {
     var Form: Form.contact.Main.Information;
 
     export function onLoad(executionContext: Xrm.ExecutionContext<any>) {
-    Form = <Form.contact.Main.Information> executionContext.getFormContext();
+        Form = <Form.contact.Main.Information> executionContext.getFormContext();
         // Code here..
         Form.getAttribute("firstname");
     }
 }
 ```
-Remember to tick 'Pass execution context as first parameter' in CRM, when adding your function to the Form.
+Remember to tick 'Pass execution context as first parameter' in CRM, when adding your function to the form.
 
-### Usign Dynamics CRM v8 and below
+### Using Dynamics CRM v8 and below
 
-Either make a new variable (i.e. `Page`), and set it to `Xrm.Page` casted to the desired form type:
+Either make a new variable (i.e. `Form`), and set it to `Xrm.Page` casted to the desired form type:
 
 ```typescript
 namespace DG.Contact {
-    const Page = <Form.contact.Main.Information>Xrm.Page;
+    const Form = <Form.contact.Main.Information> Xrm.Page;
+
     export function onLoad() {
         // Code here..
-        Page.getAttribute("firstname");
+        Form.getAttribute("firstname");
     }
 }
 ```
@@ -74,6 +77,7 @@ Or declare the Xrm object to be the form your want it to match:
 ```typescript
 namespace DG.Contact {
     declare var Xrm: Xrm<Form.contact.Main.Information>;
+
     export function onLoad() {
         // Code here..
         Xrm.Page.getAttribute("firstname");
