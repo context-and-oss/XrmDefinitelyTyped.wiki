@@ -75,7 +75,6 @@ Select-functions expect an array of properties, and the filter function expects 
 Planned features
 ----------------
 
-* Support for [association and dissassociation](https://msdn.microsoft.com/en-us/library/mt607875.aspx)
 * [Calling standard and custom actions](https://msdn.microsoft.com/en-us/library/mt607600.aspx)
 * [Retrieve using an alternate key](https://msdn.microsoft.com/en-us/library/mt607871.aspx#Anchor_3)
 * Allow manual control of paging
