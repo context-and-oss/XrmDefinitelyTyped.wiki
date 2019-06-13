@@ -30,6 +30,7 @@ Here is the full list of arguments for configuring the tool:
 | skipInactiveForms | sif         | Set to true to avoid generating types for inactive forms.
 | formIntersect     | fi          | Comma-separated list of named semicolon-separated lists of form GUIDs that should be intersected. Example: <br /> <code>MyAccountIntersect: 284FF02B-BDD1-4BB0-9BCF-6CFDBDA130D4;16068A3B-D428-4430-AEF6-397CE2AEFE07, MyContactIntersect: F4B3397C-C1A5-40BE-89DD-CEA5F7064D1D;824CFA3C-3EB4-4746-BA3C-7F1DFCA114C0</code>
 | viewIntersect     | vi          | Comma-separated list of named semicolon-separated lists of view GUIDs that should be intersected. Example: <br /> <code>MyAccountViewIntersect: 284FF02B-BDD1-4BB0-9BCF-6CFDBDA130D4;16068A3B-D428-4430-AEF6-397CE2AEFE07, MyContactViewIntersect: F4B3397C-C1A5-40BE-89DD-CEA5F7064D1D;824CFA3C-3EB4-4746-BA3C-7F1DFCA114C0</code>
+| labelMappings| lm | Comma-separated list of mappings between unicodes and the mapped string. Example:`\u2714\uFE0F: checkmark, \u26D4\uFE0F: stopsign` |
 | useconfig         | uc          | Also applies the arguments found in the `.config` file.
 | useDeprecated     | ud          | Set to true if typings for deprecated functionality should be generated
 | views             | v           | Generates declaration files for views in the given solutions. If given a string, all the interfaces will be put in a namespace of that name. For example -views=View puts all interfaces in namespace "View"
