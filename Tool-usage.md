@@ -18,6 +18,8 @@ Here is the full list of arguments for configuring the tool:
 | password          | p, pwd      | Password for the CRM system.
 | domain            | d, dmn      | Domain for the user.
 | ap                |             | Authentication Provider Type
+| mfaAppId          |             | Azure Application Id
+| mfaReturnUrl      |             | Return URL of the Azure Application
 | out               | o           | Output directory for the generated declaration files.
 | jsLib             | jl          | Output directory for the JavaScript library files (**XrmQuery files**)
 | solutions         | ss          | Comma-separated list of solutions names. Generates code for the entities found in these solutions.
