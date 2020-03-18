@@ -40,7 +40,7 @@ Below is an example of an initial setup for your code file.
 namespace DG.Contact {
     var Form: Form.contact.Main.Information;
 
-    export function onLoad(executionContext: Xrm.ExecutionContext<any>) {
+    export function onLoad(executionContext: Xrm.ExecutionContext<any,any>) {
     Form = <Form.contact.Main.Information> executionContext.getFormContext();
         // Code here..
     }
