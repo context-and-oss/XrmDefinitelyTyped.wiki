@@ -48,7 +48,7 @@ You can get the form context via the execution context on CRM function handlers,
 namespace DG.Contact {
     var Form: Form.contact.Main.Information;
 
-    export function onLoad(executionContext: Xrm.ExecutionContext<any>) {
+    export function onLoad(executionContext: Xrm.ExecutionContext<any,any>) {
         Form = <Form.contact.Main.Information> executionContext.getFormContext();
         // Code here..
         Form.getAttribute("firstname");
