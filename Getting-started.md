@@ -9,13 +9,6 @@ Prerequisities
 * [TypeScript >2.0](http://www.typescriptlang.org/index.html#download-links) installed
 * TypeScript is set up to compile `.ts` files in your project
 
-
-Video Guide
-------------
-
-[![XrmDefinitelyTyped: Setup, configuration, and usage](http://img.youtube.com/vi/kOj8AAylJIs/0.jpg)](http://www.youtube.com/watch?v=kOj8AAylJIs)
-
-
 Step-by-step
 ------------
 
@@ -84,3 +77,9 @@ namespace DG.Contact {
     }
 }
 ```
+
+(Older) Video Guide
+------------
+
+[![XrmDefinitelyTyped: Setup, configuration, and usage](http://img.youtube.com/vi/kOj8AAylJIs/0.jpg)](http://www.youtube.com/watch?v=kOj8AAylJIs)
+
