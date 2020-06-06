@@ -47,6 +47,7 @@ You can also view this list of arguments using the "**/help**" argument.
 | Argument          | Short-hand  | Description   
 | :-                | :-          |:-             
 | genconfig         | gc          | Generates a configuration file with preset dummy values
+| gendts            | gd          | Generates static declaration files only for a specific version of CRM
 | save              |             | Connects to CRM given the arguments, fetches the necessary metadata and saves it to a local file.
 | load              |             | Loads a local file containing the necessary metadata and generates the declaration files based on it.
 
