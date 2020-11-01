@@ -55,13 +55,13 @@ to achieve neater looking code. This is just like [using lambda expressions for 
 **Example:**
 
 ```typescript
-XrmQuery.retrieveMultiple(x => x.accounts) // Tells XrmQuery to retrieve accounts
+let accounts = await XrmQuery.retrieveMultiple(x => x.accounts) // Tells XrmQuery to retrieve accounts
     .select(x => [ x.accountnumber ]) // Select which attributes to retrieve, in this case just accountnumber
     .filter(x => Filter.equals(x.name, "Contoso")) // Only get accounts which have a name equal to "Contoso"
-    .execute(accounts => { 
-        // Do something with the retrieved accounts
-        console.dir(accounts);
-    });
+    .promise()
+
+// Do something with the retrieved accounts
+console.dir(accounts);
 ```
 
 Each of these lambda functions use one argument, which I usually just call `x`. Inside the function call, you can use this
