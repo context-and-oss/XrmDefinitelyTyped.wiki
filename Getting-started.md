@@ -16,7 +16,7 @@ Step-by-step
 
 1. [Install the package via NuGet](https://www.nuget.org/packages/Delegate.XrmDefinitelyTyped)
 2. Edit the `appSettings` in the configuration file (`XrmDefinitelyTyped.exe.config`) to fit your Dynamics CRM environment and needs
-   (see [arguments available to XDT](Tool-usage)). To avoid storing your password in the config file, it is possible to authenticate by using OAuth. This is done, by adding the following arguments in appSettings*: 
+   (see [arguments available to XDT](Tool-usage)). To avoid storing your password in the config file, it is possible to authenticate by using OAuth. This is done, by adding the following arguments in appSettings*:
 
 ```xml
   <appSettings>
