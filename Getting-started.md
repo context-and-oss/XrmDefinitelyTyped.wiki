@@ -33,10 +33,6 @@ In doubt about your URL? Check out this [documentation](https://docs.microsoft.c
 
 3. Alternatively, install the NuGet package [DAXIF](https://www.nuget.org/packages/Delegate.DAXIF) and edit the _Config.fsx file to contain the abovementioned arguments*. 
 
-**Creating App registration and Application User:**
-
-If you have never made an App Registration you're probably wondering what an "App id" is. We recommend following this [guide](https://powerobjects.com/development/authentication-dynamics-365-using-azure-apps/) to create an App Registration in Azure and a corresponding Application User in CDS/Dataverse
-
 
 **Usage:**
 
@@ -50,6 +46,10 @@ If you have never made an App Registration you're probably wondering what an "Ap
 *: The `DAXIF` tools contains various scripts for running our different tools as `XrmDefinitelyTyped, XrmContext, XrmMockup etc.` To read more about DAXIF and how to authenticate using this tool, read [this guide] (https://github.com/delegateas/Daxif/wiki/Using-different-auth-methods) and the additional documentation for `DAXIF`. 
 
 **: Since `.exe` files can not be run directly from Visual Studio (out-of-the-box at least), script files are included in the package to enable you to run it from the IDE (Powershell: `Run.ps1`, or F#: `Run.fsx`).
+
+**Creating App registration and Application User:**
+
+If you have never made an App Registration you're probably wondering what an "App id" is. We recommend following this [guide](https://powerobjects.com/development/authentication-dynamics-365-using-azure-apps/) to create an App Registration in Azure and a corresponding Application User in CDS/Dataverse
 
 Recommended form script file-setup
 ----------------------
