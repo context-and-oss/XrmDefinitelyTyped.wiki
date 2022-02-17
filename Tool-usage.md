@@ -21,6 +21,7 @@ Here is the full list of arguments for configuring the tool:
 | mfaAppId          |             | Azure Application Id
 | mfaReturnUrl      |             | Return URL of the Azure Application
 | mfaClientSecret   |             | Azure Application Secret
+| connectionString  |             | Connection String used for authentication
 | method            |             | Proxy, OAuth or ClientSecret
 | out               | o           | Output directory for the generated declaration files.
 | jsLib             | jl          | Output directory for the JavaScript library files (**XrmQuery files**)
