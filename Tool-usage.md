@@ -25,6 +25,7 @@ Here is the full list of arguments for configuring the tool:
 | method            |             | Proxy, OAuth or ClientSecret
 | out               | o           | Output directory for the generated declaration files.
 | jsLib             | jl          | Output directory for the JavaScript library files (**XrmQuery files**)
+| tslib             | tl          | Directory where Typescript files should be placed.
 | solutions         | ss          | Comma-separated list of solutions names. Generates code for the entities found in these solutions.
 | entities          | es          | Comma-separated list of logical names of the entities it should generate code for. This is additive with the entities gotten via the ***solutions*** argument.
 | web               | w           | Generates declaration files for the Web API endpoint. If given a string, all the interfaces will be put in a namespace of that name. For example -web=WebNs puts all interfaces in namespace "WebNs"
