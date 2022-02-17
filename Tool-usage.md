@@ -22,7 +22,7 @@ Here is the full list of arguments for configuring the tool:
 | mfaReturnUrl      |             | Return URL of the Azure Application
 | mfaClientSecret   |             | Azure Application Secret
 | connectionString  |             | Connection String used for authentication
-| method            |             | Proxy, OAuth or ClientSecret
+| method            |             | OAuth, ClientSecret or ConnectionString
 | out               | o           | Output directory for the generated declaration files.
 | jsLib             | jl          | Output directory for the JavaScript library files (**XrmQuery files**)
 | tslib             | tl          | Directory where Typescript files should be placed.
