@@ -52,7 +52,9 @@ These functions are meant to help the developer with intellisense and autocomple
 Since TypeScript supports lambda functions (shortened function declarations, i.e. `x => x + 2`), you can use these 
 to achieve neater looking code. This is just like [using lambda expressions for the method syntax of LINQ](https://msdn.microsoft.com/en-us/library/bb397947.aspx#Anchor_1).
 
-**Example:**
+### Examples
+
+**Retrieve Multiple:**
 
 ```typescript
 let accounts = await XrmQuery.retrieveMultiple(x => x.accounts) // Tells XrmQuery to retrieve accounts
@@ -71,6 +73,30 @@ Most functions in XrmQuery just expect you to return something directly on the a
 The only functions that differ are select-functions and and filter-functions (as seen above). 
 Select-functions expect an array of properties, and the filter function expects you to return a call to one of the `Filter`-functions.
 
+
+**Include Formatted Values:**
+
+If you want to access the formatted values of lookups and optionsets, you must call the `includeFormattedValuesAndLookupProperties` method after the select and filter method.
+
+```typescript
+const salesOrderDetails = await XrmQuery.retrieveMultiple(
+    (x) => x.salesorderdetails
+)
+    .select((x) => [
+        x.productid_guid,
+        x.producttypecode,
+    ])
+    .filter((x) =>
+        Filter.equals(x.salesorderid_guid.__XqwGuid, salesorderid)
+    )
+    .includeFormattedValuesAndLookupProperties()
+    .promise();
+
+salesOrderDetails.forEach(so => {
+    console.log(so.productid_formatted)
+    console.log(so.producttypecode_formatted)
+})
+```
 
 Planned features
 ----------------
